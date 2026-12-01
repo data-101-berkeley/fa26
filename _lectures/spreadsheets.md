@@ -4,5 +4,5 @@ published: true
 date: 2026-12-02
 title: Spreadsheets
 files:
-    slides: 
+    slides: https://docs.google.com/presentation/d/1XUmtUgBCsas2bBkHqnxa0Js1iM9tmEzN41Ijda86grQ/edit
 ---
