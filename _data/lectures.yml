@@ -66,6 +66,8 @@ lectures:
   # Lectures 26 (Spreadsheets) and 27 (Graph Databases) are a Wed Dec 2 makeup, listed in syllabus.yml extra_days_col2
   - slug: cloud-computing
     set_number: 28
+  - slug: closing-thoughts
+    same_day: true
   - title: <b>RRR Week</b>
     nonumber: true
   - title: <b>RRR Week</b>
