@@ -19,13 +19,13 @@ extra_days_col2:
     title: '<b>Midterm I, 7-9pm</b> &mdash; <a href="/fa26/assets/exams/fa26_midterm1.pdf">Exam</a> (<a href="/fa26/assets/exams/fa26_midterm1_sol.pdf">Solutions</a>)'
     label: exam
   - date: 2026-11-06
-    title: "<b>Midterm II, 7-9pm</b>"
+    title: '<b>Midterm II, 7-9pm</b> &mdash; <a href="/fa26/assets/exams/fa26_midterm2.pdf">Exam</a> (<a href="/fa26/assets/exams/fa26_midterm2_sol.pdf">Solutions</a>)'
     label: exam
   - date: 2026-12-02
     title: '<strong class="label label-lecture">Lecture 26</strong> <a href="/fa26/lectures/spreadsheets/">Spreadsheets</a><br/><strong class="label label-lecture">Lecture 27</strong> <a href="/fa26/lectures/graph-db/">Graph Databases</a><br/><em>(Tentative Makeup Lecture, 3-5pm on Zoom)</em>'
     label: none
   - date: 2026-12-18
-    title: "<b>Final Exam, 8-11am</b>"
+    title: '<b>Final Exam, 8-11am</b> &mdash; <a href="/fa26/assets/exams/fa26_final.pdf">Exam</a> (<a href="/fa26/assets/exams/fa26_final_sol.pdf">Solutions</a>)'
     label: exam
 
 # The dates used in extra_links_col3 below must already be included on the calendar 
